@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ammu Nation | WhiteCity RP</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+  darkMode: 'class',
+}
+</script>
+
+<style>
+body { font-family: 'Inter', sans-serif; }
+h1,h2,h3 { font-family: 'Playfair Display', serif; }
+.parallax {
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+</style>
+</head>
+
+<body class="bg-white text-gray-800 dark:bg-gray-950 dark:text-gray-200 transition-colors duration-500">
+
+<!-- NAVIGATION -->
+<header class="fixed w-full bg-white/80 dark:bg-gray-900/80 backdrop-blur-md z-50 shadow-sm">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold">Ammu Nation</h1>
+    <nav class="hidden md:flex space-x-6 text-sm">
+      <a href="#waffen" class="hover:text-red-500">Waffen</a>
+      <a href="#about" class="hover:text-red-500">Über Uns</a>
+      <a href="#kontakt" class="hover:text-red-500">Kontakt</a>
+    </nav>
+    <button onclick="document.documentElement.classList.toggle('dark')" class="bg-gray-200 dark:bg-gray-800 px-3 py-1 rounded-lg text-sm">
+      🌙
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="h-screen flex items-center justify-center text-center parallax" style="background-image:url('https://images.unsplash.com/photo-1608889175208-63bdbed8f6e5?auto=format&fit=crop&w=1600&q=80');">
+  <div class="bg-black/60 p-10 rounded-2xl text-white max-w-2xl">
+    <h2 class="text-4xl md:text-6xl mb-6">WhiteCity RP Ammu Nation</h2>
+    <p class="mb-6 text-lg">Premium Waffen • Faire Preise • Schnelle Abwicklung</p>
+    <a href="#waffen" class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-xl text-lg transition">Jetzt Waffen ansehen</a>
+  </div>
+</section>
+
+<!-- WAFFEN -->
+<section id="waffen" class="py-20 max-w-7xl mx-auto px-6">
+  <h2 class="text-4xl mb-12 text-center">Unsere Waffen</h2>
+  <div class="grid md:grid-cols-3 gap-8">
+
+    <!-- 20 Waffen Karten -->
+    <!-- Du kannst Preise jederzeit ändern -->
+
+    <script>
+      const weapons = [
+        ["Pistole",15000],
+        ["Combat Pistol",20000],
+        ["AP Pistol",35000],
+        ["SNS Pistol",12000],
+        ["Heavy Pistol",28000],
+        ["Micro SMG",45000],
+        ["SMG",60000],
+        ["Assault SMG",75000],
+        ["Combat MG",120000],
+        ["Pump Shotgun",50000],
+        ["Assault Shotgun",95000],
+        ["Carbine Rifle",130000],
+        ["Advanced Rifle",140000],
+        ["Special Carbine",160000],
+        ["Bullpup Rifle",155000],
+        ["Sniper Rifle",180000],
+        ["Heavy Sniper",250000],
+        ["Marksman Rifle",170000],
+        ["Grenade Launcher",300000],
+        ["Mini SMG",65000]
+      ];
+
+      document.write(
+        weapons.map(w=>`
+        <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+          <img src="https://source.unsplash.com/600x400/?weapon,gun" class="w-full h-56 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl mb-2">${w[0]}</h3>
+            <p class="text-red-600 font-semibold text-lg mb-4">$${w[1].toLocaleString()}</p>
+            <button class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-lg w-full">
+              Im Shop kaufen
+            </button>
+          </div>
+        </div>
+        `).join("")
+      );
+    </script>
+
+  </div>
+</section>
+
+<!-- INFO SECTION -->
+<section class="py-20 bg-gray-100 dark:bg-gray-900 text-center px-6">
+  <h2 class="text-3xl mb-6">Wichtige Information</h2>
+  <p class="max-w-3xl mx-auto text-lg">
+    Nachdem ihr eure Waffe im Shop gekauft habt, erhaltet ihr eine <strong>Ticket-Nummer</strong>.  
+    Diese Ticket-Nummer müsst ihr unbedingt im Discord als Ticket erstellen und dort einreichen.  
+    Ohne Ticket mit der Shop-Nummer erfolgt keine Waffen-Ausgabe.
+  </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 max-w-5xl mx-auto px-6 text-center">
+  <h2 class="text-4xl mb-6">Über Uns</h2>
+  <p class="text-lg leading-relaxed">
+    Ammu Nation WhiteCity RP steht für Qualität, Fairness und schnelle Bearbeitung.
+    Unser Team sorgt für reibungslose Abwicklung und RP-konforme Waffenverkäufe.
+  </p>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="py-20 bg-gray-100 dark:bg-gray-900 text-center px-6">
+  <h2 class="text-4xl mb-6">Kontakt</h2>
+  <p class="mb-4">Discord: WhiteCity RP</p>
+  <p>Öffnungszeiten: Täglich 18:00 - 23:00 Uhr</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-6 text-center text-sm bg-white dark:bg-gray-950 border-t border-gray-200 dark:border-gray-800">
+  © 2026 Ammu Nation WhiteCity RP – Alle Rechte vorbehalten
+</footer>
+
+</body>
+</html>
